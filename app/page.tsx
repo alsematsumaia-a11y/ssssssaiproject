@@ -72,7 +72,7 @@ export default function Home() {
         </div>
         <div className="hero-art">
           <div className="hero-photo">
-            <img src="/project.jpeg" alt="A relaxing facial treatment at Dalia Beauty Center" />
+            <img src="https://raw.githubusercontent.com/alsematsumaia-a11y/ssssssaiproject/main/project.jpeg" alt="A relaxing facial treatment at Dalia Beauty Center" />
             <div className="photo-caption">Feel beautiful<br/>inside & out.</div>
           </div>
           <div className="floating-seal">LUXURY<br/>CARE <b>✧</b></div>
