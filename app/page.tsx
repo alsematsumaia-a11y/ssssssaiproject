@@ -60,7 +60,7 @@ export default function Home() {
     );
   }
 
-  async function submitBooking(e: React.FormEvent) {
+  async function submitBooking(e: React.FormEvent<HTMLFormElement>) {
     e.preventDefault();
     setBusy(true);
     setStatus("");
