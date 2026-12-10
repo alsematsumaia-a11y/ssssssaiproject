@@ -21,3 +21,64 @@
   .brand-symbol{width:42px;height:42px}
   .footer-logo{max-width:180px}
 }
+
+
+/* Improved text readability over photography */
+.photo-caption{
+  display:inline-block;
+  left:20px;
+  bottom:20px;
+  max-width:calc(100% - 40px);
+  padding:12px 16px;
+  border-radius:4px;
+  background:rgba(43,29,35,.72);
+  color:#fffdfb;
+  font-size:22px;
+  line-height:1.35;
+  text-shadow:0 1px 3px rgba(0,0,0,.35);
+  box-shadow:0 4px 18px rgba(35,22,28,.18);
+}
+.gallery-tile:after{
+  background:linear-gradient(
+    to bottom,
+    rgba(35,22,28,.04) 18%,
+    rgba(35,22,28,.18) 48%,
+    rgba(35,22,28,.82) 100%
+  );
+}
+.gallery-tile span{
+  font-size:11px;
+  font-weight:700;
+  letter-spacing:1.5px;
+  line-height:1.5;
+  color:#fff;
+  text-shadow:0 2px 5px rgba(0,0,0,.65);
+}
+.service-info h3{
+  color:#302127;
+  font-weight:600;
+}
+.service-info p{
+  color:#65545b;
+  font-size:11px;
+  line-height:1.65;
+}
+.service-info strong{
+  color:#914b64;
+  font-weight:700;
+}
+.eyebrow{
+  color:#987545;
+}
+@media(max-width:650px){
+  .photo-caption{
+    left:14px;
+    bottom:14px;
+    padding:10px 12px;
+    font-size:19px;
+  }
+  .gallery-tile span{
+    font-size:10px;
+    letter-spacing:1.1px;
+  }
+}
