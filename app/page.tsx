@@ -46,10 +46,10 @@ export default function Home() {
   const serviceImages: Record<string, string> = {
     hair: "/images/hair-care.jpg",
     nails: "/images/nails.jpg",
-    lashes: "/images/Lashes.jpg",
+    lashes: "/images/lashes.jpg",
     henna: "/images/henna.jpg",
     facial: "/images/facial.jpg",
-    moroccan: "/images/moroocan-bath.jpg"
+    moroccan: "/images/moroccan-bath.jpg"
   };
 
   function toggleService(id: string) {
@@ -189,7 +189,7 @@ export default function Home() {
         <div className="hero-art">
           <div className="hero-photo">
             <img
-              src="https://raw.githubusercontent.com/alsematsumaia-a11y/ssssssaiproject/main/project.jpeg"
+              src="/images/project.jpeg"
               alt="A relaxing facial treatment at Dalia Beauty Center"
             />
             <div className="photo-caption">
@@ -235,7 +235,7 @@ export default function Home() {
         <div className="service-grid">
           {services.map((s, i) => (
             <article className="service-card" key={s.id}>
-              <div className={service-art art-${i + 1}}>
+              <div className={`service-art art-${i + 1}`}>
                 <img
                   src={serviceImages[s.id]}
                   alt={s.name}
@@ -364,7 +364,7 @@ export default function Home() {
             </h3>
             <p>
               {selected.length
-                ? ${selected.length} service(s) selected
+                ? `${selected.length} service(s) selected`
                 : "Choose services to start building your package."}
             </p>
 
@@ -405,12 +405,15 @@ export default function Home() {
 
         <div className="gallery-grid">
           <div className="gallery-tile gallery-one">
+            <img src="/images/nails.jpg" alt="Nail care at Dalia Beauty Center" />
             <span>NAILS & DETAILS</span>
           </div>
           <div className="gallery-tile gallery-two">
+            <img src="/images/lashes.jpg" alt="Lash services at Dalia Beauty Center" />
             <span>SOFT GLAM</span>
           </div>
           <div className="gallery-tile gallery-three">
+            <img src="/images/moroccan-bath.jpg" alt="Moroccan bath experience at Dalia Beauty Center" />
             <span>SELF-CARE MOMENTS</span>
           </div>
         </div>
