@@ -145,7 +145,7 @@ export default function Home() {
           <span className="brand-mark">D</span>
           <span>
             DALIA
-            <small>BEAUTY CENTER</small>
+            <small>BEAUTY &amp; CONFIDENCE</small>
           </span>
         </a>
 
@@ -570,7 +570,7 @@ export default function Home() {
           <span className="brand-mark">D</span>
           <span>
             DALIA
-            <small>BEAUTY CENTER</small>
+            <small>BEAUTY &amp; CONFIDENCE</small>
           </span>
         </a>
         <p>Luxury Care · Cairo, Egypt</p>
