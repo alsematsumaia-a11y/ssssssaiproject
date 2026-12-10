@@ -142,7 +142,7 @@ export default function Home() {
     <main>
       <header className="nav">
         <a className="brand" href="#home">
-          <span className="brand-mark">D</span>
+          <img className="brand-symbol" src="/images/dal-logo-monogram.png" alt="Dalia Beauty Center monogram" />
           <span>
             DALIA
             <small>BEAUTY &amp; CONFIDENCE</small>
@@ -566,12 +566,8 @@ export default function Home() {
       </section>
 
       <footer>
-        <a className="brand" href="#home">
-          <span className="brand-mark">D</span>
-          <span>
-            DALIA
-            <small>BEAUTY &amp; CONFIDENCE</small>
-          </span>
+        <a className="footer-logo" href="#home">
+          <img src="/images/dalia-logo-wordmark.png" alt="Dalia Beauty Center — Beauty & Confidence" />
         </a>
         <p>Luxury Care · Cairo, Egypt</p>
         <small>
