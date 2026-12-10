@@ -128,3 +128,25 @@
     padding:6px 8px;
   }
 }
+
+
+/* Matching soft frame for service names + darker descriptions */
+.service-info h3{
+  display:inline-block;
+  padding:6px 9px;
+  margin:0 0 8px;
+  border-radius:3px;
+  background:#f8eef0;
+}
+.service-info p{
+  color:#49383f;
+}
+@media(max-width:650px){
+  .service-info h3{
+    padding:6px 8px;
+    margin-bottom:8px;
+  }
+  .service-info p{
+    color:#49383f;
+  }
+}
